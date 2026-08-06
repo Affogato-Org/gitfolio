@@ -101,6 +101,14 @@ export default function Home() {
               color="yellow"
               href="#"
             />
+            {/* Project 5 */}
+            <ProjectCard 
+              title="PROJECT_FIVE"
+              description="Keep building and adding to your portfolio. Each project tells part of your developer story."
+              tags={["JAVA", "DJANGO", "POSTGRESQL"]}
+              color="yellow"
+              href="#"
+            />
           </div>
         </section>
 
