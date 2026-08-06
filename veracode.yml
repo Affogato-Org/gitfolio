@@ -4,6 +4,7 @@ veracode_static_scan:
     trigger: true
     branches_to_run:
       - main
+      - feature/workflow
   pull_request:
     trigger: true
     target_branch:
@@ -16,3 +17,4 @@ veracode_sca_scan:
     trigger: true
     branches_to_run:
       - main
+      -feature/workflow
