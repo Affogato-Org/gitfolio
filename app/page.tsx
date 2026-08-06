@@ -189,7 +189,7 @@ export default function Home() {
 function ProjectCard({ title, description, tags, color, href }: { title: string, description: string, tags: string[], color: "cyan" | "fuchsia" | "purple" | "yellow", href: string }) {
   // Valid color options for the card styling
   const validColors = ["cyan", "fuchsia", "purple", "yellow"] as const;
-  
+  const test = "this is a test string to push";
   // Runtime validation: default to "cyan" if an invalid color is provided
   const safeColor = validColors.includes(color) ? color : "cyan";
 
