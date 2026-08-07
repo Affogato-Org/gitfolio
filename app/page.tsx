@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const basePath = process.env.NODE_ENV === "production" ? "/gfbs3-portfolio-demo" : "";
+const basePath = process.env.NODE_ENV === "production" ? "/gfbs3-portfolio-demo1" : "";
 
 export default function Home() {
   return (
@@ -98,6 +98,14 @@ export default function Home() {
               title="PROJECT_FOUR"
               description="Keep building and adding to your portfolio. Each project tells part of your developer story."
               tags={["PYTHON", "DJANGO", "POSTGRESQL"]}
+              color="yellow"
+              href="#"
+            />
+            {/* Project 5 */}
+            <ProjectCard 
+              title="PROJECT_FIVE"
+              description="Keep building and adding to your portfolio. Each project tells part of your developer story."
+              tags={["JAVA", "DJANGO", "POSTGRESQL"]}
               color="yellow"
               href="#"
             />
