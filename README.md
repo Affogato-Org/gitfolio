@@ -25,7 +25,7 @@ cd YOUR_REPO_NAME
 npm install
 
 # Start the development server
-npm run dev
+npm run dev.  
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to see your portfolio.
